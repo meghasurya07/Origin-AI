@@ -5,17 +5,17 @@ import { makeBreadcrumbJsonLd } from "../lib/breadcrumbs";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "Learn about Origin AI — an Indian AI research lab founded in 2025 by Megha Surya Bodepudi and Mahesh Bodepudi. Building safe, general-purpose artificial intelligence from India to compete at the frontier.",
+    "Origin AI deploys frontier open-source AI models on-premise inside air-gapped environments for defense, banking, healthcare, and critical infrastructure. Founded in India in 2025 by Megha Surya Bodepudi and Mahesh Bodepudi. No data leaves the room.",
   openGraph: {
-    title: "About Origin AI — Mission, Team & Vision",
+    title: "About Origin AI - Air-Gapped AI Deployment, Mission & Team",
     description:
-      "Origin AI is an Indian AI research lab building safe, general-purpose artificial intelligence. Meet the founding team and learn about our mission.",
+      "Origin AI deploys open-source AI models on-premise inside air-gapped environments. Meet the founding team and learn about our mission to bring frontier AI behind your walls.",
     url: "https://www.originai.in/about",
   },
   twitter: {
-    title: "About Origin AI — Mission, Team & Vision",
+    title: "About Origin AI - Air-Gapped AI Deployment, Mission & Team",
     description:
-      "Indian AI research lab building safe AGI. Meet the founding team and learn about our mission.",
+      "We deploy open-source AI on-premise inside air-gapped environments for defense, banking, healthcare, and critical infrastructure. No data leaves the room.",
   },
   alternates: {
     canonical: "https://www.originai.in/about",
@@ -36,7 +36,7 @@ const faqJsonLd = {
       name: "What is Origin AI?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Origin AI is an Indian AI research lab founded in 2025, building safe general-purpose intelligence and foundational AI models. Based in India, Origin AI is dedicated to advancing India's leadership in the global AI race while ensuring the benefits of AI are widely accessible.",
+        text: "Origin AI is an Indian AI company founded in 2025 that deploys frontier open-source AI models on-premise inside air-gapped environments for defense contractors, banks, hospitals, and critical infrastructure operators. We fine-tune models with proprietary data, running without internet connection. No data leaves the room.",
       },
     },
     {
@@ -44,15 +44,7 @@ const faqJsonLd = {
       name: "Who founded Origin AI?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Origin AI was co-founded by Megha Surya Bodepudi and Mahesh Bodepudi in 2025.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "Where is Origin AI based?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "Origin AI is based in India. The company is building sovereign AI infrastructure and foundational models to advance India's leadership in the global AI race.",
+        text: "Origin AI was co-founded by Megha Surya Bodepudi and Mahesh Bodepudi in 2025 in India.",
       },
     },
     {
@@ -60,7 +52,23 @@ const faqJsonLd = {
       name: "What does Origin AI do?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Origin AI focuses on foundational AI research spanning machine learning, natural language processing, and computer vision. The lab is building safe, general-purpose intelligence (AGI) and foundational AI models, with a strong emphasis on AI safety, alignment, and responsible development.",
+        text: "Origin AI deploys open-source AI models (Llama, Gemma, Mistral, DeepSeek, Qwen) on customer infrastructure inside air-gapped environments. We fine-tune these models with proprietary data for 20-40% better performance on domain-specific tasks, and provide enterprise cybersecurity services alongside every deployment. No internet connection is required - no data ever leaves the facility.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "What industries does Origin AI serve?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "Origin AI serves defense and intelligence agencies, banks and financial institutions, hospitals and healthcare providers, critical infrastructure operators (nuclear plants, power grids, water systems), and government organizations - any sector where data sovereignty is non-negotiable and sending data to a cloud AI API is not an option.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "Where is Origin AI based?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "Origin AI is based in India. The company builds sovereign AI infrastructure and deploys air-gapped AI systems for organizations globally.",
       },
     },
   ],

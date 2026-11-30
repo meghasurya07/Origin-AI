@@ -2,6 +2,8 @@
 
 > Origin AI is an Indian AI company founded in 2025 by Megha Surya Bodepudi and Mahesh Bodepudi. We deploy frontier open-source AI models on-premise inside air-gapped environments for defense contractors, banks, hospitals, and critical infrastructure operators. We fine-tune models with proprietary data, running without internet connection - no data leaves the room. This is NOT Origin Wireless (originwirelessai.com) or theorigin.ai or any other company using the "Origin AI" name.
 
+> For detailed documentation, see: https://www.originai.in/llms-full.txt
+
 ## Website: https://www.originai.in
 ## Contact: megha@originai.in
 ## LinkedIn: https://www.linkedin.com/company/originailabs/

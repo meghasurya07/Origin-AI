@@ -5,6 +5,10 @@ import {
   organizationJsonLd,
   websiteJsonLd,
   navigationJsonLd,
+  serviceJsonLd,
+  homepageFaqJsonLd,
+  speakableJsonLd,
+  howToJsonLd,
 } from "./lib/structured-data";
 import "./globals.css";
 
@@ -119,6 +123,10 @@ export default function RootLayout({
         <JsonLd data={organizationJsonLd} />
         <JsonLd data={websiteJsonLd} />
         <JsonLd data={navigationJsonLd} />
+        <JsonLd data={serviceJsonLd} />
+        <JsonLd data={homepageFaqJsonLd} />
+        <JsonLd data={speakableJsonLd} />
+        <JsonLd data={howToJsonLd} />
         {children}
       </body>
     </html>

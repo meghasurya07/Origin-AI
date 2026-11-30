@@ -5,17 +5,17 @@ import { makeBreadcrumbJsonLd } from "../lib/breadcrumbs";
 export const metadata: Metadata = {
   title: "Careers",
   description:
-    "Join Origin AI — India's frontier AI research lab. We're building a world-class team of researchers, engineers, and builders to develop safe general-purpose intelligence.",
+    "Join Origin AI - deploy frontier open-source AI models inside air-gapped environments for defense, banking, healthcare, and critical infrastructure. We are hiring engineers, ML specialists, and security researchers.",
   openGraph: {
-    title: "Careers at Origin AI — Join India's Frontier AI Lab",
+    title: "Careers at Origin AI - Deploy Frontier AI Behind Secure Walls",
     description:
-      "Join Origin AI and help build the future of artificial general intelligence from India.",
+      "Join Origin AI and help deploy frontier AI inside air-gapped environments for defense, banking, healthcare, and critical infrastructure.",
     url: "https://www.originai.in/careers",
   },
   twitter: {
-    title: "Careers at Origin AI — Join India's Frontier AI Lab",
+    title: "Careers at Origin AI - Deploy Frontier AI Behind Secure Walls",
     description:
-      "Join Origin AI and help build the future of artificial general intelligence from India.",
+      "Join Origin AI and help deploy frontier AI inside air-gapped environments for defense, banking, healthcare, and critical infrastructure.",
   },
   alternates: {
     canonical: "https://www.originai.in/careers",

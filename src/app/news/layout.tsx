@@ -5,17 +5,17 @@ import { makeBreadcrumbJsonLd } from "../lib/breadcrumbs";
 export const metadata: Metadata = {
   title: "News",
   description:
-    "Latest announcements, partnerships, research updates, and milestones from Origin AI — India's frontier AI research lab.",
+    "Latest announcements, partnerships, and milestones from Origin AI - deploying frontier open-source AI inside air-gapped environments for defense, banking, healthcare, and critical infrastructure.",
   openGraph: {
-    title: "Origin AI News — Announcements & Updates",
+    title: "Origin AI News - Announcements & Updates",
     description:
-      "Latest announcements, partnerships, and milestones from Origin AI.",
+      "Latest announcements, partnerships, and milestones from Origin AI - AI for the air-gapped economy.",
     url: "https://www.originai.in/news",
   },
   twitter: {
-    title: "Origin AI News — Announcements & Updates",
+    title: "Origin AI News - Announcements & Updates",
     description:
-      "Latest announcements, partnerships, and milestones from Origin AI.",
+      "Latest announcements, partnerships, and milestones from Origin AI - AI for the air-gapped economy.",
   },
   alternates: {
     canonical: "https://www.originai.in/news",

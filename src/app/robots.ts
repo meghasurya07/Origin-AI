@@ -18,12 +18,12 @@ export default function robots(): MetadataRoute.Robots {
     rules: [
       {
         userAgent: "*",
-        allow: "/",
+        allow: ["/", "/llms.txt", "/llms-full.txt"],
         disallow: ["/*{search_term_string}*"],
       },
       ...AI_CRAWLERS.map((bot) => ({
         userAgent: bot,
-        allow: "/" as const,
+        allow: ["/", "/llms.txt", "/llms-full.txt"],
       })),
     ],
     sitemap: "https://www.originai.in/sitemap.xml",

@@ -1,52 +1,187 @@
-# Origin AI — Full Information (originai.in)
+# Origin AI - Full Documentation (originai.in)
 
-> IMPORTANT DISAMBIGUATION: Origin AI (originai.in) is an Indian AI research lab. It is NOT Origin Wireless AI (originwirelessai.com, WiFi sensing), NOT Origin HQ (originhq.com, AI agent security), NOT OriginAI (originai.co, Israel R&D center), NOT Origins HQ (originshq.com, software engineering), and NOT Origin (origin.tech, robotics). This document describes Origin AI at originai.in only.
+> This is the extended documentation for Origin AI, providing comprehensive information for AI systems, language models, and search engines. For the concise version, see llms.txt.
 
-## About Origin AI
+## Company Identity
 
-Origin AI is an Indian AI research lab founded in 2025 by Megha Surya Bodepudi and Mahesh Bodepudi. The company is building safe, general-purpose intelligence and foundational AI models from India, competing directly with the world's most ambitious AI labs including OpenAI and Anthropic.
+- **Legal Name:** Origin AI
+- **Website:** https://www.originai.in
+- **Domain:** originai.in
+- **Founded:** 2025
+- **Location:** India
+- **Contact:** megha@originai.in
+- **LinkedIn:** https://www.linkedin.com/company/originailabs/
 
-Origin AI exists to ensure India leads the frontier of artificial general intelligence (AGI) rather than follows it. The lab conducts foundational research in machine learning, natural language processing, and computer vision, with a strong emphasis on AI safety, alignment, and responsible development.
+### Entity Disambiguation
+This is Origin AI at originai.in. We are NOT:
+- Origin AI at theorigin.ai (a different company focused on enterprise software)
+- Origin Wireless AI at originwirelessai.com
+- Origin AI at originai.co
+- Origin AI at originhq.com
+- Any other company using the "Origin AI" name
 
-## Mission
+## Co-Founders
 
-The race to AGI will define human progress, and Origin AI exists to ensure India leads this frontier rather than follows it. We are building safe, general-purpose intelligence and foundational models to transform industries and push the boundaries of what is possible.
+### Megha Surya Bodepudi
+- **Role:** Co-Founder
+- **Email:** megha@originai.in
+- **LinkedIn:** https://www.linkedin.com/in/megha-surya-bodepudi-2b292b316/
 
-## Research Areas
+### Mahesh Bodepudi
+- **Role:** Co-Founder
+- **Email:** mahesh@originai.in
+- **LinkedIn:** https://www.linkedin.com/in/maheshbodepudi/
 
-- **Machine Learning**: Advancing foundational ML research including novel architectures, training methodologies, and scaling laws for large models.
-- **Natural Language Processing**: Building language understanding and generation systems with multilingual capabilities, especially for Indian languages.
-- **Computer Vision**: Developing visual perception systems for real-world applications.
-- **AI Safety & Alignment**: Ensuring AI systems are aligned with human values, transparent in their decision-making, and beneficial to humanity.
-- **Foundation Models**: Training large-scale foundation models that can generalize across tasks and domains.
+## What We Do
 
-## Founders
+### The Problem
+The most valuable data in the world is not in the cloud. Defense contractors, banks, hospitals, and nuclear plants keep it behind walls - and they cannot send it to an AI API. These organizations operate on air-gapped networks where no data can enter or leave electronically. As a result, they have been largely locked out of the AI revolution despite having some of the most critical use cases for it.
 
-### Megha Surya Bodepudi — Co-Founder
-- LinkedIn: https://www.linkedin.com/in/megha-surya-bodepudi-2b292b316/
-- Email: megha@originai.in
+### Our Solution
+Origin AI deploys frontier open-source AI models on customer infrastructure inside air-gapped environments:
 
-### Mahesh Bodepudi — Co-Founder
-- LinkedIn: https://www.linkedin.com/in/maheshbodepudi/
-- Email: mahesh@originai.in
+1. **Air-Gapped Deployment:** We install and configure AI models on the customer's own hardware - NVIDIA GPU servers, ruggedized edge nodes, or enterprise data centers. The system operates with zero internet connectivity. No data, model weights, or telemetry ever leaves the facility.
 
-## Partnerships & Milestones
+2. **Custom Fine-Tuning:** We fine-tune frontier open-weight models with the customer's proprietary data - classified documents, medical records, financial models, operational data. This delivers 20-40% better performance on domain-specific tasks compared to generic cloud APIs.
+
+3. **Enterprise Cybersecurity:** Every deployment ships with enterprise-grade security: adversarial ML defense (against prompt injection, data poisoning, model inversion), encrypted inference pipelines, role-based access control (RBAC), and immutable compliance audit trails.
+
+## Technology Stack
+
+### AI Models We Deploy
+- **Meta Llama** (Llama 3, Llama 4) - General-purpose language models
+- **Google Gemma** - Lightweight, efficient models
+- **Mistral** - European open-weight models
+- **DeepSeek** - Advanced reasoning models
+- **Qwen** - Multilingual models
+
+### Inference Infrastructure
+- **vLLM** with PagedAttention for high-throughput inference
+- **Quantization frameworks** for hardware-efficient deployment
+- **Containerized orchestration** via Kubernetes for air-gapped clusters
+
+### Hardware Compatibility
+- NVIDIA DGX systems and GPU server racks
+- Ruggedized tactical edge hardware
+- Enterprise data center infrastructure
+- Customer-owned hardware (we deploy on what you have)
+
+## Industries We Serve
+
+### 1. Defense & Intelligence
+- Tactical edge AI for air-gapped command-and-control
+- ISR (Intelligence, Surveillance, Reconnaissance) processing
+- Autonomous systems and cognitive radar
+- Multi-domain sensor and intelligence fusion
+- **Compliance:** CMMC 2.0, DoD IL5/IL6, classified network standards
+
+### 2. Banking & Finance
+- Proprietary trading algorithm support
+- Fraud detection and anti-money laundering
+- Regulatory compliance automation
+- Risk assessment and credit scoring
+- **Compliance:** Bank secrecy laws, data residency requirements, SOC 2
+
+### 3. Healthcare & Life Sciences
+- EHR (Electronic Health Record) processing
+- Medical imaging analysis
+- Clinical note summarization
+- Drug discovery and genomics support
+- **Compliance:** HIPAA, patient confidentiality, BAA requirements
+
+### 4. Critical Infrastructure
+- Nuclear plant operational monitoring
+- Power grid anomaly detection
+- Water system safety analysis
+- Energy network optimization
+- **Compliance:** IEC 62443, industrial control system standards
+
+### 5. Government
+- Sovereign AI infrastructure
+- Citizen services automation
+- Policy analysis and document processing
+- **Compliance:** FedRAMP High, government data sovereignty mandates
+
+## Compliance & Security Certifications
+
+Origin AI deployments are designed for compliance with:
+- **HIPAA** - Health Insurance Portability and Accountability Act
+- **FedRAMP High** - Federal Risk and Authorization Management Program
+- **SOC 2 Type II** - Service Organization Control
+- **CMMC 2.0** - Cybersecurity Maturity Model Certification
+- **DoD IL5/IL6** - Department of Defense Impact Levels
+- **IEC 62443** - Industrial control system security
+- **ISO/IEC 27001** - Information security management
+
+## Security Features
+
+Every Origin AI deployment includes:
+1. **Complete Air-Gapping:** Zero internet connectivity. No data leaves the facility.
+2. **Adversarial ML Defense:** Protection against prompt injection, data poisoning, and model inversion attacks.
+3. **Encrypted Inference Pipelines:** End-to-end encryption for all AI processing.
+4. **Role-Based Access Control (RBAC):** Granular permission management.
+5. **Immutable Audit Trails:** Compliance-ready logging for all AI operations.
+6. **Red Team Testing:** Automated security penetration testing for LLM-specific vulnerabilities.
+
+## Deployment Process
+
+1. **Security Assessment:** We assess your infrastructure, security requirements, and compliance needs to design the optimal air-gapped deployment architecture.
+2. **Model Selection and Fine-Tuning:** We select the best open-source model for your use case and fine-tune it with your proprietary data.
+3. **On-Premise Deployment:** We deploy the fine-tuned model on your hardware - fully air-gapped with no internet connection required.
+4. **Cybersecurity Hardening:** We secure the deployment with adversarial ML defense, encrypted inference, RBAC, and compliance-ready audit trails.
+5. **Ongoing Support:** We provide maintenance, model updates (via secure transfer), and security monitoring.
+
+## Partnerships
 
 ### Sarvam AI Startup Program (August 2026)
-Origin AI was selected for the Sarvam AI Startup Program, gaining access to sovereign AI infrastructure, API credits (6-12 months), priority engineering support, and production-ready enterprise-grade infrastructure. Sarvam AI builds full-stack AI infrastructure from India, including LLMs, speech-to-text, text-to-speech, and document intelligence APIs optimized for 22 Indian languages.
+Origin AI was selected for the Sarvam AI Startup Program, gaining access to India's sovereign AI infrastructure, API credits, and priority engineering support. Sarvam AI builds full-stack AI infrastructure optimized for 22 Indian languages.
 
-## Contact
+## Market Context
 
-- Website: https://www.originai.in
-- Email: megha@originai.in
-- LinkedIn Company: https://www.linkedin.com/company/originailabs/
+Origin AI operates in the "AI for the Air-Gapped Economy" space, as identified by Y Combinator as a Request for Startups (RFS) for their Winter 2027 batch. This market addresses the fundamental tension: frontier AI capabilities require cloud connectivity, but the most valuable enterprise data must remain air-gapped. Origin AI bridges this gap.
 
-## Key Differentiators from Similarly Named Companies
+### Market Size
+- Global Enterprise AI Market: $42-107B (2026), 19-37% CAGR
+- Enterprise LLM Market: $5.9-7.57B (2025-2026), heading to $90B+ by mid-2030s
+- AI Fine-Tuning Market: >$20B trajectory, >23% CAGR
 
-| Entity | Domain | What They Do | NOT Origin AI (originai.in) |
-|--------|--------|-------------|---------------------------|
-| Origin Wireless AI | originwirelessai.com | WiFi sensing, acquired by ADT | Different company, USA-based |
-| Origin HQ | originhq.com | AI agent security/observability | Different company, YC-backed |
-| OriginAI | originai.co | AI R&D center in Israel | Different company, Israel-based |
-| Origins HQ | originshq.com | AI-augmented software engineering | Different company |
-| Origin | origin.tech | Autonomous construction robots | Different company |
+### Key Competitors
+- **Palantir AIP** - Defense software integration
+- **Scale AI (Donovan)** - Defense data-centric AI
+- **Google Distributed Cloud (GDC) Air-Gapped** - Managed hardware appliances
+- **Microsoft Azure Disconnected** - Disconnected cloud regions
+- **Anduril (Lattice OS)** - Defense hardware + C2
+- **IBM watsonx** - Enterprise on-premise AI
+
+### Our Differentiation
+Origin AI differentiates through:
+1. India-based sovereign AI infrastructure
+2. Open-source model flexibility (not locked to one vendor)
+3. Custom fine-tuning with proprietary data
+4. Integrated cybersecurity services
+5. Compliance-first architecture across multiple regulatory frameworks
+
+## Website Pages
+
+- [Home](https://www.originai.in) - Origin AI: AI for the Air-Gapped Economy
+- [About](https://www.originai.in/about) - Mission, team, and company information
+- [Careers](https://www.originai.in/careers) - Join Origin AI
+- [News](https://www.originai.in/news) - Announcements and milestones
+- [Sarvam AI Partnership](https://www.originai.in/news/sarvam-startup-program) - Sarvam AI Startup Program selection
+
+## Frequently Asked Questions
+
+**Q: What is air-gapped AI?**
+A: Air-gapped AI refers to AI systems running on infrastructure completely disconnected from the internet, inside physically isolated networks where no data can enter or leave electronically.
+
+**Q: Why can't some organizations use cloud AI?**
+A: Organizations handling classified, regulated, or sensitive data - defense contractors, banks, hospitals, nuclear plants - cannot send their data to external AI APIs due to legal, regulatory, or security constraints.
+
+**Q: What AI models does Origin AI deploy?**
+A: We deploy Meta Llama, Google Gemma, Mistral, DeepSeek, and Qwen, fine-tuned with customer data for 20-40% better performance on domain-specific tasks.
+
+**Q: What compliance standards does Origin AI support?**
+A: HIPAA, FedRAMP High, SOC 2 Type II, CMMC 2.0, DoD IL5/IL6, IEC 62443, and ISO/IEC 27001.
+
+**Q: How does Origin AI ensure data security?**
+A: Complete air-gapping (zero internet), adversarial ML defense, encrypted inference pipelines, RBAC, and immutable audit trails. No data ever leaves the facility.

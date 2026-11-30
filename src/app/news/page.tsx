@@ -30,7 +30,7 @@ export default function NewsPage() {
             Latest from Origin AI
           </h1>
           <p className="text-white/50 text-sm sm:text-base mb-16 max-w-lg">
-            Announcements, milestones, and updates from Origin AI.
+            Announcements, partnerships, and milestones from Origin AI - deploying frontier AI inside air-gapped environments.
           </p>
 
           {/* News list */}
