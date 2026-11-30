@@ -24,13 +24,23 @@ interface LinkColumn {
 
 const FOOTER_COLUMNS: LinkColumn[] = [
   {
-    title: "Research",
+    title: "Solutions",
     links: [
-      { label: "Research Overview", href: "/research" },
-      { label: "Research Areas", href: "/research/areas" },
-      { label: "Publications", href: "/publications" },
-      { label: "Technical Reports", href: "/reports" },
-      { label: "Benchmarks", href: "/benchmarks" },
+      { label: "Air-Gapped AI Deployment", href: "/solutions" },
+      { label: "On-Premise Fine-Tuning", href: "/solutions" },
+      { label: "Cybersecurity Services", href: "/solutions" },
+      { label: "Compliance & Accreditation", href: "/solutions" },
+      { label: "Edge AI", href: "/solutions" },
+    ],
+  },
+  {
+    title: "Industries",
+    links: [
+      { label: "Defense & Intelligence", href: "/industries" },
+      { label: "Banking & Finance", href: "/industries" },
+      { label: "Healthcare", href: "/industries" },
+      { label: "Critical Infrastructure", href: "/industries" },
+      { label: "Government", href: "/industries" },
     ],
   },
   {
@@ -40,17 +50,7 @@ const FOOTER_COLUMNS: LinkColumn[] = [
       { label: "Mission", href: "/about" },
       { label: "Team", href: "/about" },
       { label: "Careers", href: "/careers" },
-      { label: "Contact", href: "/contact" },
-    ],
-  },
-  {
-    title: "Safety & Governance",
-    links: [
-      { label: "Safety Approach", href: "/safety" },
-      { label: "Transparency", href: "/transparency" },
-      { label: "Research Ethics", href: "/ethics" },
-      { label: "Responsible AI", href: "/responsible-ai" },
-      { label: "Privacy Policy", href: "/privacy" },
+      { label: "News", href: "/news" },
     ],
   },
 ];
@@ -82,14 +82,14 @@ export default function Footer() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="/Origin AI.png"
-              alt="Origin AI - Frontier AI Research Lab from India"
+              alt="Origin AI - AI for the Air-Gapped Economy"
               width="600"
               height="400"
               className="h-40 w-auto -mt-14 -ml-14"
             />
           </div>
           <p className="text-sm leading-relaxed max-w-sm">
-            Origin AI is dedicated to developing the next generation of intelligent systems while ensuring their benefits are widely accessible.
+            We deploy frontier open-source AI models on your infrastructure - air-gapped, fine-tuned with your data, secured with enterprise cybersecurity. No data leaves the room.
           </p>
         </div>
 

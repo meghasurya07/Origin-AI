@@ -30,19 +30,19 @@ const TEAM = [
 /** Mission pillar data. */
 const PILLARS = [
   {
-    label: "Research",
+    label: "Air-Gapped AI",
     value:
-      "Advancing foundational AI research in machine learning, NLP, and computer vision.",
+      "Deploying frontier open-source models on-premise inside air-gapped environments - no internet, no cloud, no data exposure.",
   },
   {
-    label: "Safety",
+    label: "Fine-Tuning",
     value:
-      "Developing AI systems that are aligned, transparent, and beneficial to humanity.",
+      "Custom fine-tuning with your proprietary data for 20-40% better performance than generic cloud APIs on domain-specific tasks.",
   },
   {
-    label: "Impact",
+    label: "Cybersecurity",
     value:
-      "Making cutting-edge AI accessible and driving India's leadership in the global AI race.",
+      "Enterprise-grade threat detection, adversarial ML defense, and compliance-ready audit trails for HIPAA, FedRAMP, SOC 2, and CMMC.",
   },
 ] as const;
 
@@ -57,9 +57,9 @@ export default function AboutPage() {
           <SectionLabel text="About Origin AI" />
           <h1 className="text-white text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-semibold leading-[1.1] tracking-tight">
             <span className="sr-only">Origin AI: </span>
-            Building the future of{" "}
+            AI that runs behind your{" "}
             <span className="bg-[linear-gradient(90deg,#0ea5e9,#7dd3fc,#0ea5e9)] bg-clip-text text-transparent">
-              intelligence
+              walls
             </span>
           </h1>
         </motion.div>
@@ -76,7 +76,7 @@ export default function AboutPage() {
             Our Mission
           </h2>
           <p className="text-white/60 text-sm sm:text-base leading-relaxed mb-6">
-            The race to AGI will define human progress, and Origin AI exists to ensure India leads this frontier rather than follows it. We are building safe, general-purpose intelligence and foundational models to transform industries and push the boundaries of what is possible, competing directly with the world&apos;s most ambitious labs.
+            The most valuable data in the world is not in the cloud. Defense contractors, banks, hospitals, and nuclear plants keep it behind walls - and they cannot send it to an AI API. Origin AI exists to bring the full power of frontier AI to these organizations. We deploy open-source models on their infrastructure, fine-tuned with their data, running without internet connection. No data leaves the room.
           </p>
           <PillarGrid items={PILLARS} />
         </motion.div>

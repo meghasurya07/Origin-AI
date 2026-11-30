@@ -17,23 +17,33 @@ const geistSans = Geist({
 
 export const metadata: Metadata = {
   title: {
-    default: "Origin AI - Frontier AI Research Lab from India",
+    default: "Origin AI - AI for the Air-Gapped Economy | On-Premise AI Deployment",
     template: "%s - Origin AI",
   },
   description:
-    "Origin AI is an Indian AI research lab founded in 2025 by Megha Surya Bodepudi and Mahesh Bodepudi. Building safe general-purpose intelligence and foundational AI models from India, competing with OpenAI and Anthropic. Visit originai.in.",
+    "Origin AI deploys frontier open-source AI models on-premise inside air-gapped environments for defense, banking, healthcare, and critical infrastructure. Fine-tuned with your data, no internet required. No data leaves the room. Founded in India by Megha Surya Bodepudi and Mahesh Bodepudi.",
   keywords: [
     "Origin AI",
     "Origin AI India",
     "originai.in",
-    "Origin AI research lab",
-    "AI research lab India",
-    "artificial general intelligence",
-    "frontier AI research",
+    "air-gapped AI",
+    "on-premise AI deployment",
+    "air-gapped economy",
+    "on-premise LLM",
+    "air-gapped LLM deployment",
+    "enterprise AI deployment",
+    "defense AI",
+    "healthcare AI on-premise",
+    "banking AI on-premise",
+    "HIPAA compliant AI",
+    "FedRAMP AI",
+    "SOC 2 AI",
+    "CMMC AI",
+    "fine-tuned AI models",
+    "open-source AI deployment",
+    "data sovereignty AI",
+    "cybersecurity AI",
     "Indian AI startup",
-    "AGI research India",
-    "Origin AI research",
-    "safe AI India",
     "Megha Surya Bodepudi",
     "Mahesh Bodepudi",
     "Origin AI founders",
@@ -51,9 +61,9 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "Origin AI - Frontier AI Research Lab from India | originai.in",
+    title: "Origin AI - AI for the Air-Gapped Economy | originai.in",
     description:
-      "Origin AI is an Indian AI research lab founded in 2025, building safe general-purpose intelligence and foundational AI models. Competing with OpenAI and Anthropic to advance India's leadership in the global AI race.",
+      "Origin AI deploys frontier open-source AI models on-premise inside air-gapped environments for defense, banking, healthcare, and critical infrastructure. Fine-tuned with your data, no internet required. No data leaves the room.",
     url: "https://www.originai.in",
     siteName: "Origin AI",
     images: [
@@ -61,7 +71,7 @@ export const metadata: Metadata = {
         url: "/og-image.png",
         width: 1200,
         height: 630,
-        alt: "Origin AI - Frontier AI Research Lab from India",
+        alt: "Origin AI - AI for the Air-Gapped Economy",
       },
     ],
     locale: "en_IN",
@@ -69,9 +79,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Origin AI - Frontier AI Research Lab from India",
+    title: "Origin AI - AI for the Air-Gapped Economy",
     description:
-      "Indian AI research lab building safe general-purpose intelligence and foundational AI models. Founded 2025.",
+      "We deploy frontier open-source AI models on-premise inside air-gapped environments. Fine-tuned with your data, no internet required. No data leaves the room.",
     images: ["/og-image.png"],
   },
   alternates: {

@@ -14,8 +14,8 @@ interface NavItem {
 }
 
 const NAV_LINKS: NavItem[] = [
-  { label: "Research", href: "/research" },
-  { label: "Products", href: "/products", dropdown: true },
+  { label: "Solutions", href: "/solutions" },
+  { label: "Industries", href: "/industries", dropdown: true },
   { label: "News", href: "/news" },
   { label: "About", href: "/about" },
   { label: "Careers", href: "/careers" },
@@ -63,7 +63,7 @@ export default function Navbar() {
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src="/Origin AI.png"
-            alt="Origin AI - Frontier AI Research Lab from India"
+            alt="Origin AI - AI for the Air-Gapped Economy"
             width="600"
             height="400"
             className="h-28 sm:h-36 md:h-48 w-auto -my-4 sm:-my-6 md:-my-8"
@@ -91,7 +91,7 @@ export default function Navbar() {
           href="/try-origin"
           className="hidden md:block bg-white text-black text-xs lg:text-sm font-medium px-3 lg:px-4 py-2 lg:py-2.5 rounded-full hover:bg-white/90 transition-colors whitespace-nowrap"
         >
-          Try Origin
+          Contact Us
         </Link>
 
         <button
@@ -124,7 +124,7 @@ export default function Navbar() {
                   className="flex-1 text-center bg-white text-black text-sm font-medium px-4 py-2.5 rounded-full hover:bg-white/90 transition-colors"
                   onClick={() => setMenuOpen(false)}
                 >
-                  Try Origin
+                  Contact Us
                 </Link>
               </div>
             </div>

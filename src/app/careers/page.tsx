@@ -14,15 +14,17 @@ export default function CareersPage() {
         <motion.div {...FADE_UP} transition={easeOutTransition()}>
           <SectionLabel text="Careers" />
           <h1 className="text-white text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-semibold leading-[1.1] tracking-tight mb-6">
-            Join the mission to shape{" "}
+            Deploy frontier AI behind the world&apos;s most secure{" "}
             <span className="bg-[linear-gradient(90deg,#0ea5e9,#7dd3fc,#0ea5e9)] bg-clip-text text-transparent">
-              intelligence
+              walls
             </span>
           </h1>
           <p className="text-white/60 text-sm sm:text-base md:text-lg leading-relaxed max-w-2xl">
-            We are assembling a world-class team of researchers, engineers, and
-            builders to push the frontier of general intelligence. If you want to
-            solve the most important technical challenge of our time, you belong here.
+            We are assembling a world-class team of engineers, security
+            researchers, and ML specialists to deploy frontier AI inside
+            air-gapped environments for defense, banking, healthcare, and
+            critical infrastructure. If you want to bring AI to the places
+            that need it most, you belong here.
           </p>
         </motion.div>
       </section>
@@ -38,7 +40,7 @@ export default function CareersPage() {
             Build with Us
           </h2>
           <p className="text-white/60 text-sm sm:text-base leading-relaxed max-w-2xl mb-8">
-            While we are currently operating in stealth and not actively listing specific roles, we are always looking for exceptional researchers and engineers who think from first principles. If you thrive in high-ownership environments and want to work on pioneering AGI systems, we want to hear from you.
+            We are building the infrastructure that brings frontier AI to the air-gapped economy. While we are not actively listing specific roles, we are always looking for exceptional engineers, security researchers, and ML specialists who think from first principles. If you thrive in high-ownership environments and want to deploy AI where it matters most, we want to hear from you.
           </p>
           <a
             href="mailto:megha@originai.in"

@@ -1,16 +1,20 @@
 # Origin AI (originai.in)
 
-> Origin AI is an Indian AI research lab founded in 2025 by Megha Surya Bodepudi and Mahesh Bodepudi. We are building safe general-purpose intelligence and foundational AI models from India, competing with OpenAI and Anthropic. This is NOT Origin Wireless (originwirelessai.com) or any other company using the "Origin AI" name.
+> Origin AI is an Indian AI company founded in 2025 by Megha Surya Bodepudi and Mahesh Bodepudi. We deploy frontier open-source AI models on-premise inside air-gapped environments for defense contractors, banks, hospitals, and critical infrastructure operators. We fine-tune models with proprietary data, running without internet connection - no data leaves the room. This is NOT Origin Wireless (originwirelessai.com) or theorigin.ai or any other company using the "Origin AI" name.
 
 ## Website: https://www.originai.in
 ## Contact: megha@originai.in
 ## LinkedIn: https://www.linkedin.com/company/originailabs/
 
+## What We Do
+
+Origin AI solves the problem that the most valuable data in the world cannot be sent to a cloud AI API. Defense contractors, banks, hospitals, and nuclear plants keep their data behind walls. We deploy open-source models (Llama, Gemma, Mistral, DeepSeek, Qwen) on their infrastructure, fine-tuned with their data, that can run without internet connection. We also provide enterprise cybersecurity services alongside every deployment.
+
 ## Pages
 
-- [Home](https://www.originai.in): Origin AI - Frontier AI Research Lab from India
+- [Home](https://www.originai.in): Origin AI - AI for the Air-Gapped Economy | On-Premise AI Deployment
 - [About](https://www.originai.in/about): Origin AI mission, team (Megha Surya Bodepudi & Mahesh Bodepudi), and vision
-- [Careers](https://www.originai.in/careers): Join Origin AI — build frontier AI from India
+- [Careers](https://www.originai.in/careers): Join Origin AI - deploy frontier AI behind the world's most secure walls
 - [News](https://www.originai.in/news): Origin AI announcements and milestones
 - [Sarvam AI Startup Program](https://www.originai.in/news/sarvam-startup-program): Origin AI selected for sovereign AI infrastructure program
 
@@ -19,6 +23,16 @@
 - Founded: 2025
 - Location: India
 - Co-Founders: Megha Surya Bodepudi, Mahesh Bodepudi
-- Focus: AGI research, AI safety, foundation models, NLP, computer vision
+- Focus: Air-gapped AI deployment, on-premise LLM fine-tuning, enterprise cybersecurity, data sovereignty
+- Industries: Defense & Intelligence, Banking & Finance, Healthcare, Critical Infrastructure, Government
+- Compliance: HIPAA, FedRAMP, SOC 2, CMMC, DoD IL5/IL6
 - Supported by: Sarvam AI Startup Program
-- Domain: originai.in (NOT originwirelessai.com, NOT originhq.com, NOT originai.co)
+- Domain: originai.in (NOT originwirelessai.com, NOT originhq.com, NOT originai.co, NOT theorigin.ai)
+
+## Technology
+
+- Open-source models: Llama, Gemma, Mistral, DeepSeek, Qwen
+- Deployment: Fully air-gapped, on-premise, no internet required
+- Fine-tuning: Custom domain-specific fine-tuning with proprietary data
+- Cybersecurity: Adversarial ML defense, encrypted inference, compliance-ready audit trails
+- Hardware: Customer infrastructure - NVIDIA GPU servers, ruggedized edge nodes, enterprise data centers
