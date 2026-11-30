@@ -127,7 +127,7 @@ export default function ContactPage() {
   };
 
   return (
-    <main className="relative w-full h-screen overflow-hidden bg-black font-sans selection:bg-white/20 selection:text-white">
+    <main className="relative w-full min-h-screen bg-black font-sans selection:bg-white/20 selection:text-white">
       {/* ── Background Video ──────────────────────── */}
       <BackgroundVideo />
       <div className="fixed inset-0 bg-black/70 z-[1]" />
@@ -147,9 +147,9 @@ export default function ContactPage() {
       </div>
 
       {/* ── Split Layout ──────────────────────────── */}
-      <div className="relative z-10 flex flex-col lg:flex-row h-screen">
+      <div className="relative z-10 flex flex-col lg:flex-row min-h-screen">
         {/* ── Left: Hero Pitch ──────────────────── */}
-        <div className="relative lg:w-[45%] flex flex-col justify-center px-6 sm:px-10 md:px-16 lg:px-20 pt-24 sm:pt-28 pb-6 lg:pb-0 lg:pt-0">
+        <div className="relative lg:w-[45%] flex flex-col justify-center px-6 sm:px-10 md:px-16 lg:px-20 pt-28 sm:pt-36 pb-10 lg:pb-0 lg:pt-0">
           {/* Subtle gradient background on left */}
           <div className="absolute inset-0 pointer-events-none" />
 
@@ -191,7 +191,7 @@ export default function ContactPage() {
         </div>
 
         {/* ── Right: Form ───────────────────────── */}
-        <div className="lg:w-[55%] flex items-center justify-center px-4 sm:px-8 md:px-12 lg:px-16 py-6 lg:py-10 overflow-y-auto">
+        <div className="lg:w-[55%] flex items-center justify-center px-4 sm:px-8 md:px-12 lg:px-16 py-10 lg:py-20">
           <motion.div
             {...FADE_UP}
             transition={{ duration: 0.8, delay: 0.15 }}
