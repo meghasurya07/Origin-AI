@@ -166,7 +166,7 @@ export default function ContactPage() {
               <span className="bg-[linear-gradient(90deg,#0ea5e9,#7dd3fc,#0ea5e9)] bg-clip-text text-transparent whitespace-nowrap">
                 Air-Gapped
               </span>{" "}
-              Organizations Choose <span className="whitespace-nowrap">Origin AI.</span>
+              Organizations Choose Origin AI.
             </h1>
             <p className="text-white/50 text-sm sm:text-base leading-relaxed max-w-md mb-10">
               Purpose built for the world&apos;s most secure environments.
