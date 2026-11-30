@@ -163,7 +163,7 @@ export default function ContactPage() {
           <motion.div {...FADE_UP} transition={{ duration: 0.8 }} className="relative z-10">
             <h1 className={`${playfair.className} text-white text-4xl sm:text-5xl md:text-6xl lg:text-6xl xl:text-7xl font-medium leading-[1.05] tracking-[-0.01em] mb-6`}>
               See Why{" "}
-              <span className="bg-[linear-gradient(90deg,#0ea5e9,#7dd3fc,#0ea5e9)] bg-clip-text text-transparent">
+              <span className="bg-[linear-gradient(90deg,#0ea5e9,#7dd3fc,#0ea5e9)] bg-clip-text text-transparent whitespace-nowrap">
                 Air-Gapped
               </span>{" "}
               Organizations Choose Origin AI.
