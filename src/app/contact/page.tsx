@@ -2,9 +2,16 @@
 
 import { useState } from "react";
 import Link from "next/link";
+import { Playfair_Display } from "next/font/google";
 import { motion } from "motion/react";
 import { FADE_UP } from "../lib/animations";
 import BackgroundVideo from "../components/BackgroundVideo";
+
+const playfair = Playfair_Display({
+  subsets: ["latin"],
+  weight: ["700", "800", "900"],
+  display: "swap",
+});
 
 // ── Types ─────────────────────────────────────────────────────────────
 
@@ -154,7 +161,7 @@ export default function ContactPage() {
           <div className="absolute inset-0 pointer-events-none" />
 
           <motion.div {...FADE_UP} transition={{ duration: 0.8 }} className="relative z-10">
-            <h1 className="text-white text-3xl sm:text-4xl md:text-5xl lg:text-[3.5rem] xl:text-6xl font-semibold leading-[1.1] tracking-tight mb-6">
+            <h1 className={`${playfair.className} text-white text-4xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl font-black leading-[1.0] tracking-tight mb-6`}>
               See Why{" "}
               <span className="bg-[linear-gradient(90deg,#0ea5e9,#7dd3fc,#0ea5e9)] bg-clip-text text-transparent">
                 Air-Gapped
