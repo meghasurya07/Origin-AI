@@ -9,7 +9,7 @@ import BackgroundVideo from "../components/BackgroundVideo";
 
 const playfair = Playfair_Display({
   subsets: ["latin"],
-  weight: ["700", "800", "900"],
+  weight: ["400", "500", "600", "700"],
   display: "swap",
 });
 
@@ -161,7 +161,7 @@ export default function ContactPage() {
           <div className="absolute inset-0 pointer-events-none" />
 
           <motion.div {...FADE_UP} transition={{ duration: 0.8 }} className="relative z-10">
-            <h1 className={`${playfair.className} text-white text-4xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl font-black leading-[1.0] tracking-tight mb-6`}>
+            <h1 className={`${playfair.className} text-white text-4xl sm:text-5xl md:text-6xl lg:text-6xl xl:text-7xl font-medium leading-[1.05] tracking-[-0.01em] mb-6`}>
               See Why{" "}
               <span className="bg-[linear-gradient(90deg,#0ea5e9,#7dd3fc,#0ea5e9)] bg-clip-text text-transparent">
                 Air-Gapped
@@ -432,7 +432,7 @@ export default function ContactPage() {
                   disabled={status === "loading"}
                   className="w-full bg-white text-black text-sm font-semibold uppercase tracking-wider py-3.5 rounded-full hover:bg-white/90 transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
                 >
-                  {status === "loading" ? "Submitting..." : "Request a Demo"}
+                  {status === "loading" ? "Submitting..." : "Submit"}
                 </button>
 
                 {/* Error message */}
