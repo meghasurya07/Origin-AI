@@ -176,7 +176,7 @@ export default function ContactPage() {
 
             {/* Supported by */}
             <div className="flex items-center gap-6">
-              <span className="text-[10px] uppercase tracking-[0.2em] text-white/25">
+              <span className="text-[10px] uppercase tracking-[0.2em] text-white/50">
                 Supported by
               </span>
               <a
@@ -441,10 +441,10 @@ export default function ContactPage() {
                 )}
 
                 {/* Privacy note */}
-                <p className="mt-5 text-white/20 text-[10px] text-center leading-relaxed">
+                <p className="mt-5 text-white/40 text-[10px] text-center leading-relaxed">
                   For details about how we collect, use, and protect your
                   information, please see our{" "}
-                  <Link href="/privacy" className="underline hover:text-white/40 transition-colors">
+                  <Link href="/privacy" className="underline hover:text-white/60 transition-colors">
                     privacy policy
                   </Link>
                   .
