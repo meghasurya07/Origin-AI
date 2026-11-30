@@ -21,7 +21,7 @@ export default function ArticleMeta({
     <div className="flex items-center gap-3">
       <time
         dateTime={dateTime}
-        className="text-[10px] sm:text-xs uppercase tracking-widest text-white/40"
+        className="bg-[linear-gradient(90deg,#0ea5e9,#7dd3fc,#0ea5e9)] bg-clip-text text-transparent text-[10px] sm:text-xs uppercase tracking-widest font-medium"
       >
         {dateLabel}
       </time>

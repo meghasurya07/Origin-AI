@@ -3,7 +3,6 @@
 import Navbar from "./components/Navbar";
 import SupportedBy from "./components/SupportedBy";
 import CTASection from "./components/CTASection";
-import FAQSection from "./components/FAQSection";
 import FooterWrapper from "./components/FooterWrapper";
 import BackgroundVideo from "./components/BackgroundVideo";
 import SectionLabel from "./components/SectionLabel";
@@ -159,9 +158,6 @@ export default function Home() {
 
       {/* ── Supported By ──────────────────────────── */}
       <SupportedBy />
-
-      {/* ── FAQ Section (AEO/GEO) ─────────────────── */}
-      <FAQSection />
 
       {/* ── CTA Section ─────────────────────────────── */}
       <CTASection />
