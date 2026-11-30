@@ -176,7 +176,7 @@ export default function ContactPage() {
 
             {/* Supported by */}
             <div className="flex items-center gap-6">
-              <span className="text-[10px] uppercase tracking-[0.2em] text-white/50">
+              <span className="text-xs uppercase tracking-[0.2em] text-white/50">
                 Supported by
               </span>
               <a
@@ -419,7 +419,7 @@ export default function ContactPage() {
                     onChange={(e) => update("consent", e.target.checked)}
                     className="mt-0.5 w-4 h-4 rounded border-white/20 bg-white/5 text-sky-500 focus:ring-sky-500/30 focus:ring-offset-0 cursor-pointer"
                   />
-                  <span className="text-white/40 text-xs leading-relaxed group-hover:text-white/50 transition-colors">
+                  <span className="text-white/40 text-sm leading-relaxed group-hover:text-white/50 transition-colors">
                     Yes, I would like to receive communications regarding
                     Origin AI&apos;s products, services, and events. I can
                     unsubscribe at any time.
@@ -441,7 +441,7 @@ export default function ContactPage() {
                 )}
 
                 {/* Privacy note */}
-                <p className="mt-5 text-white/40 text-[10px] text-center leading-relaxed">
+                <p className="mt-5 text-white/40 text-xs text-center leading-relaxed">
                   For details about how we collect, use, and protect your
                   information, please see our{" "}
                   <Link href="/privacy" className="underline hover:text-white/60 transition-colors">
