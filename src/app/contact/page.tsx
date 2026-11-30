@@ -156,17 +156,17 @@ export default function ContactPage() {
       {/* ── Split Layout ──────────────────────────── */}
       <div className="relative z-10 flex flex-col lg:flex-row min-h-screen">
         {/* ── Left: Hero Pitch ──────────────────── */}
-        <div className="relative lg:w-[45%] flex flex-col justify-center px-6 sm:px-10 md:px-16 lg:px-20 pt-28 sm:pt-36 pb-10 lg:pb-0 lg:pt-0">
+        <div className="relative lg:w-[45%] flex flex-col justify-center px-6 sm:px-10 md:px-14 lg:px-14 pt-28 sm:pt-36 pb-10 lg:pb-0 lg:pt-0">
           {/* Subtle gradient background on left */}
           <div className="absolute inset-0 pointer-events-none" />
 
           <motion.div {...FADE_UP} transition={{ duration: 0.8 }} className="relative z-10">
             <h1 className={`${playfair.className} text-white text-4xl sm:text-5xl md:text-6xl lg:text-6xl xl:text-7xl font-medium leading-[1.05] tracking-[-0.01em] mb-6`}>
               See Why{" "}
-              <span className="bg-[linear-gradient(90deg,#0ea5e9,#7dd3fc,#0ea5e9)] bg-clip-text text-transparent whitespace-nowrap">
+              <span className="bg-gradient-to-r from-[#F97316] to-[#FBBF24] bg-clip-text text-transparent whitespace-nowrap">
                 Air-Gapped
               </span>{" "}
-              Organizations Choose Origin AI.
+              Organizations Choose <span className="bg-[linear-gradient(90deg,#0ea5e9,#7dd3fc,#0ea5e9)] bg-clip-text text-transparent whitespace-nowrap">Origin AI.</span>
             </h1>
             <p className="text-white/50 text-sm sm:text-base leading-relaxed max-w-md mb-10">
               Purpose built for the world&apos;s most secure environments.
