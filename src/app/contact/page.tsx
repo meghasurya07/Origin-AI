@@ -4,6 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { motion } from "motion/react";
 import { FADE_UP } from "../lib/animations";
+import BackgroundVideo from "../components/BackgroundVideo";
 
 // ── Types ─────────────────────────────────────────────────────────────
 
@@ -22,20 +23,39 @@ const INDUSTRIES = [
 ] as const;
 
 const COUNTRIES = [
-  "India",
-  "United States",
-  "United Kingdom",
-  "United Arab Emirates",
-  "Saudi Arabia",
-  "Singapore",
-  "Australia",
-  "Canada",
-  "Germany",
-  "France",
-  "Israel",
-  "Japan",
-  "South Korea",
-  "Other",
+  "Afghanistan", "Albania", "Algeria", "Andorra", "Angola", "Antigua and Barbuda",
+  "Argentina", "Armenia", "Australia", "Austria", "Azerbaijan", "Bahamas", "Bahrain",
+  "Bangladesh", "Barbados", "Belarus", "Belgium", "Belize", "Benin", "Bhutan",
+  "Bolivia", "Bosnia and Herzegovina", "Botswana", "Brazil", "Brunei", "Bulgaria",
+  "Burkina Faso", "Burundi", "Cabo Verde", "Cambodia", "Cameroon", "Canada",
+  "Central African Republic", "Chad", "Chile", "China", "Colombia", "Comoros",
+  "Congo", "Costa Rica", "Croatia", "Cuba", "Cyprus", "Czech Republic",
+  "Democratic Republic of the Congo", "Denmark", "Djibouti", "Dominica",
+  "Dominican Republic", "East Timor", "Ecuador", "Egypt", "El Salvador",
+  "Equatorial Guinea", "Eritrea", "Estonia", "Eswatini", "Ethiopia", "Fiji",
+  "Finland", "France", "Gabon", "Gambia", "Georgia", "Germany", "Ghana", "Greece",
+  "Grenada", "Guatemala", "Guinea", "Guinea-Bissau", "Guyana", "Haiti", "Honduras",
+  "Hungary", "Iceland", "India", "Indonesia", "Iran", "Iraq", "Ireland", "Israel",
+  "Italy", "Ivory Coast", "Jamaica", "Japan", "Jordan", "Kazakhstan", "Kenya",
+  "Kiribati", "Kuwait", "Kyrgyzstan", "Laos", "Latvia", "Lebanon", "Lesotho",
+  "Liberia", "Libya", "Liechtenstein", "Lithuania", "Luxembourg", "Madagascar",
+  "Malawi", "Malaysia", "Maldives", "Mali", "Malta", "Marshall Islands",
+  "Mauritania", "Mauritius", "Mexico", "Micronesia", "Moldova", "Monaco",
+  "Mongolia", "Montenegro", "Morocco", "Mozambique", "Myanmar", "Namibia", "Nauru",
+  "Nepal", "Netherlands", "New Zealand", "Nicaragua", "Niger", "Nigeria",
+  "North Korea", "North Macedonia", "Norway", "Oman", "Pakistan", "Palau",
+  "Palestine", "Panama", "Papua New Guinea", "Paraguay", "Peru", "Philippines",
+  "Poland", "Portugal", "Qatar", "Romania", "Russia", "Rwanda",
+  "Saint Kitts and Nevis", "Saint Lucia", "Saint Vincent and the Grenadines",
+  "Samoa", "San Marino", "Sao Tome and Principe", "Saudi Arabia", "Senegal",
+  "Serbia", "Seychelles", "Sierra Leone", "Singapore", "Slovakia", "Slovenia",
+  "Solomon Islands", "Somalia", "South Africa", "South Korea", "South Sudan",
+  "Spain", "Sri Lanka", "Sudan", "Suriname", "Sweden", "Switzerland", "Syria",
+  "Taiwan", "Tajikistan", "Tanzania", "Thailand", "Togo", "Tonga",
+  "Trinidad and Tobago", "Tunisia", "Turkey", "Turkmenistan", "Tuvalu", "Uganda",
+  "Ukraine", "United Arab Emirates", "United Kingdom", "United States", "Uruguay",
+  "Uzbekistan", "Vanuatu", "Vatican City", "Venezuela", "Vietnam", "Yemen",
+  "Zambia", "Zimbabwe",
 ] as const;
 
 const ORG_SIZES = [
@@ -108,8 +128,12 @@ export default function ContactPage() {
 
   return (
     <main className="relative w-full min-h-screen bg-black font-sans selection:bg-white/20 selection:text-white">
+      {/* ── Background Video ──────────────────────── */}
+      <BackgroundVideo />
+      <div className="fixed inset-0 bg-black/70 z-[1]" />
+
       {/* ── Logo ──────────────────────────────────── */}
-      <div className="absolute top-2 sm:top-3 md:top-5 -left-4 sm:-left-1 md:left-0 z-30 overflow-hidden h-10 sm:h-14 md:h-20 flex items-center">
+      <div className="relative z-20 absolute top-2 sm:top-3 md:top-5 -left-4 sm:-left-1 md:left-0 overflow-hidden h-10 sm:h-14 md:h-20 flex items-center">
         <Link href="/">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
@@ -123,11 +147,11 @@ export default function ContactPage() {
       </div>
 
       {/* ── Split Layout ──────────────────────────── */}
-      <div className="flex flex-col lg:flex-row min-h-screen">
+      <div className="relative z-10 flex flex-col lg:flex-row min-h-screen">
         {/* ── Left: Hero Pitch ──────────────────── */}
         <div className="relative lg:w-[45%] flex flex-col justify-center px-6 sm:px-10 md:px-16 lg:px-20 pt-28 sm:pt-36 pb-10 lg:pb-0 lg:pt-0">
           {/* Subtle gradient background on left */}
-          <div className="absolute inset-0 bg-gradient-to-br from-black via-black to-sky-950/20 pointer-events-none" />
+          <div className="absolute inset-0 pointer-events-none" />
 
           <motion.div {...FADE_UP} transition={{ duration: 0.8 }} className="relative z-10">
             <h1 className="text-white text-3xl sm:text-4xl md:text-5xl lg:text-[3.5rem] xl:text-6xl font-semibold leading-[1.1] tracking-tight mb-6">
