@@ -14,8 +14,8 @@ interface NavItem {
 }
 
 const NAV_LINKS: NavItem[] = [
-  { label: "Solutions", href: "/solutions" },
-  { label: "Industries", href: "/industries", dropdown: true },
+  { label: "Solutions", href: "/#solutions" },
+  { label: "Industries", href: "/#industries", dropdown: true },
   { label: "News", href: "/news" },
   { label: "About", href: "/about" },
   { label: "Careers", href: "/careers" },

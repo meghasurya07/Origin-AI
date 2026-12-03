@@ -19,7 +19,6 @@ export default function robots(): MetadataRoute.Robots {
       {
         userAgent: "*",
         allow: ["/", "/llms.txt", "/llms-full.txt"],
-        disallow: ["/*{search_term_string}*"],
       },
       ...AI_CRAWLERS.map((bot) => ({
         userAgent: bot,

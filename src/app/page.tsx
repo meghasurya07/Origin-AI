@@ -121,7 +121,10 @@ export default function Home() {
       </div>
 
       {/* ── What is Origin AI? (crawlable content for SEO) ── */}
-      <section className="relative z-10 w-full max-w-5xl mx-auto px-4 sm:px-8 md:px-12 mt-20 sm:mt-28 md:mt-36">
+      <section
+        id="solutions"
+        className="relative z-10 w-full max-w-5xl mx-auto px-4 sm:px-8 md:px-12 mt-20 sm:mt-28 md:mt-36 scroll-mt-24"
+      >
         <div className="liquid-glass rounded-2xl p-6 sm:p-10 md:p-12">
           <h2 className="text-white text-xl sm:text-2xl md:text-3xl font-semibold tracking-tight mb-4">
             What is Origin AI?
@@ -134,7 +137,10 @@ export default function Home() {
       </section>
 
       {/* ── Industries We Serve ─────────────────────── */}
-      <section className="relative z-10 w-full max-w-5xl mx-auto px-4 sm:px-8 md:px-12 mt-16 sm:mt-20 md:mt-24">
+      <section
+        id="industries"
+        className="relative z-10 w-full max-w-5xl mx-auto px-4 sm:px-8 md:px-12 mt-16 sm:mt-20 md:mt-24 scroll-mt-24"
+      >
         <div className="liquid-glass rounded-2xl p-6 sm:p-10 md:p-12">
           <h2 className="text-white text-xl sm:text-2xl md:text-3xl font-semibold tracking-tight mb-4">
             Industries We Serve

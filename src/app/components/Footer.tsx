@@ -26,21 +26,21 @@ const FOOTER_COLUMNS: LinkColumn[] = [
   {
     title: "Solutions",
     links: [
-      { label: "Air-Gapped AI Deployment", href: "/solutions" },
-      { label: "On-Premise Fine-Tuning", href: "/solutions" },
-      { label: "Cybersecurity Services", href: "/solutions" },
-      { label: "Compliance & Accreditation", href: "/solutions" },
-      { label: "Edge AI", href: "/solutions" },
+      { label: "Air-Gapped AI Deployment", href: "/#solutions" },
+      { label: "On-Premise Fine-Tuning", href: "/#solutions" },
+      { label: "Cybersecurity Services", href: "/#solutions" },
+      { label: "Compliance & Accreditation", href: "/#solutions" },
+      { label: "Edge AI", href: "/#solutions" },
     ],
   },
   {
     title: "Industries",
     links: [
-      { label: "Defense & Intelligence", href: "/industries" },
-      { label: "Banking & Finance", href: "/industries" },
-      { label: "Healthcare", href: "/industries" },
-      { label: "Critical Infrastructure", href: "/industries" },
-      { label: "Government", href: "/industries" },
+      { label: "Defense & Intelligence", href: "/#industries" },
+      { label: "Banking & Finance", href: "/#industries" },
+      { label: "Healthcare", href: "/#industries" },
+      { label: "Critical Infrastructure", href: "/#industries" },
+      { label: "Government", href: "/#industries" },
     ],
   },
   {

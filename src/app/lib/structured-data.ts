@@ -118,15 +118,6 @@ export const websiteJsonLd = {
   url: BASE_URL,
   publisher: { "@id": `${BASE_URL}/#organization` },
   inLanguage: "en",
-  potentialAction: {
-    "@type": "SearchAction",
-    target: {
-      "@type": "EntryPoint",
-      urlTemplate:
-        "https://www.google.com/search?q=site%3Aoriginai.in+{search_term_string}",
-    },
-    "query-input": "required name=search_term_string",
-  },
 };
 
 /** SiteNavigationElement graph for primary nav links. */
@@ -147,6 +138,11 @@ export const navigationJsonLd = {
       "@type": "SiteNavigationElement",
       name: "Origin AI News",
       url: `${BASE_URL}/news`,
+    },
+    {
+      "@type": "SiteNavigationElement",
+      name: "Contact Origin AI",
+      url: `${BASE_URL}/contact`,
     },
   ],
 };
