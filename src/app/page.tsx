@@ -2,6 +2,7 @@
 
 import Navbar from "./components/Navbar";
 import SupportedBy from "./components/SupportedBy";
+import PartnerNetworks from "./components/PartnerNetworks";
 import CTASection from "./components/CTASection";
 import FooterWrapper from "./components/FooterWrapper";
 import BackgroundVideo from "./components/BackgroundVideo";
@@ -158,6 +159,9 @@ export default function Home() {
 
       {/* ── Supported By ──────────────────────────── */}
       <SupportedBy />
+
+      {/* ── Partner Networks ──────────────────────── */}
+      <PartnerNetworks />
 
       {/* ── CTA Section ─────────────────────────────── */}
       <CTASection />

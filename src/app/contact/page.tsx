@@ -179,20 +179,14 @@ export default function ContactPage() {
               <span className="text-xs uppercase tracking-[0.2em] text-white/50">
                 Supported by
               </span>
-              <a
-                href="https://www.sarvam.ai"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img
-                  src="/sarvam_logo.svg"
-                  alt="Sarvam AI"
-                  width="80"
-                  height="30"
-                  className="h-8 w-auto opacity-40 hover:opacity-70 transition-opacity"
-                />
-              </a>
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src="/sarvam_logo.svg"
+                alt="Sarvam AI"
+                width="80"
+                height="30"
+                className="h-8 w-auto opacity-40 hover:opacity-70 transition-opacity"
+              />
             </div>
           </motion.div>
         </div>
