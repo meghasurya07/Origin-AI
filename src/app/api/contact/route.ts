@@ -23,11 +23,14 @@ function isRateLimited(ip: string): boolean {
   return false;
 }
 
+function cleanOptionalText(value: unknown): string | null {
+  return typeof value === "string" && value.trim() ? value.trim() : null;
+}
+
 // ── POST handler ──────────────────────────────────────────────────────
 
 export async function POST(request: NextRequest) {
   try {
-    // Rate limit
     const ip =
       request.headers.get("x-forwarded-for")?.split(",")[0]?.trim() ||
       request.headers.get("x-real-ip") ||
@@ -42,17 +45,21 @@ export async function POST(request: NextRequest) {
 
     const body = await request.json();
 
-    // Validate required fields
-    const { firstName, lastName, email, company, country, jobTitle, industry, orgSize } = body;
+    const firstName = cleanOptionalText(body.firstName);
+    const lastName = cleanOptionalText(body.lastName);
+    const fullName =
+      cleanOptionalText(body.fullName) ??
+      cleanOptionalText(body.name) ??
+      ([firstName, lastName].filter(Boolean).join(" ") || null);
+    const email = cleanOptionalText(body.email);
 
-    if (!firstName?.trim() || !lastName?.trim() || !email?.trim() || !company?.trim() || !country?.trim() || !jobTitle?.trim() || !industry?.trim() || !orgSize?.trim()) {
+    if (!fullName || !email) {
       return NextResponse.json(
-        { error: "Please fill in all required fields." },
+        { error: "Please enter your name and email address." },
         { status: 400 }
       );
     }
 
-    // Basic email validation
     const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
     if (!emailRegex.test(email)) {
       return NextResponse.json(
@@ -61,19 +68,32 @@ export async function POST(request: NextRequest) {
       );
     }
 
-    // Insert into Supabase
+    const rawServices = Array.isArray(body.services)
+      ? body.services
+      : Array.isArray(body.selected)
+        ? body.selected
+        : [];
+    const services = rawServices
+      .filter((item: unknown): item is string => typeof item === "string" && item.trim().length > 0)
+      .map((item: string) => item.trim());
+
+    const useCase =
+      cleanOptionalText(body.message) ?? cleanOptionalText(body.useCase);
+
     const { error } = await supabase.from("demo_requests").insert({
-      first_name: firstName.trim(),
-      last_name: lastName.trim(),
-      email: email.trim().toLowerCase(),
-      company: company.trim(),
-      country: country.trim(),
-      job_title: jobTitle.trim(),
-      phone: body.phone?.trim() || null,
-      industry: industry.trim(),
-      org_size: orgSize.trim(),
-      use_case: body.useCase?.trim() || null,
-      marketing_consent: body.consent ?? false,
+      full_name: fullName,
+      first_name: firstName,
+      last_name: lastName,
+      email: email.toLowerCase(),
+      company: cleanOptionalText(body.company),
+      country: cleanOptionalText(body.country),
+      job_title: cleanOptionalText(body.jobTitle),
+      phone: cleanOptionalText(body.phone),
+      industry: cleanOptionalText(body.industry),
+      org_size: cleanOptionalText(body.orgSize),
+      use_case: useCase,
+      services,
+      marketing_consent: Boolean(body.consent),
       ip_address: ip,
       user_agent: request.headers.get("user-agent") || null,
       submitted_at: new Date().toISOString(),
@@ -82,10 +102,10 @@ export async function POST(request: NextRequest) {
     if (error) {
       console.error("Supabase insert error:", error);
 
-      // Handle duplicate email
+      // Handle duplicate email gracefully
       if (error.code === "23505") {
         return NextResponse.json(
-          { message: "You have already submitted a request. We will be in touch." },
+          { message: "We already have your inquiry and will follow up shortly." },
           { status: 200 }
         );
       }
@@ -97,7 +117,7 @@ export async function POST(request: NextRequest) {
     }
 
     return NextResponse.json(
-      { message: "Demo request submitted successfully." },
+      { message: "Message sent successfully." },
       { status: 201 }
     );
   } catch {

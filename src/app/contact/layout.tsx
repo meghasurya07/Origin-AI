@@ -3,19 +3,19 @@ import JsonLd from "../components/JsonLd";
 import { makeBreadcrumbJsonLd } from "../lib/breadcrumbs";
 
 export const metadata: Metadata = {
-  title: "Request a Demo",
+  title: "Contact",
   description:
-    "Request a demo of Origin AI's air-gapped AI deployment. See how we deploy frontier open-source models on your infrastructure - fine-tuned with your data, no internet required, no data leaves the room.",
+    "Contact Origin AI to deploy frontier open-source AI models inside air-gapped, on-premise environments for defense, banking, healthcare, and critical infrastructure. No data leaves the room.",
   openGraph: {
-    title: "Request a Demo - Origin AI | Air-Gapped AI Deployment",
+    title: "Contact Origin AI - AI for the Air-Gapped Economy",
     description:
-      "See how Origin AI deploys frontier open-source AI models on-premise inside air-gapped environments for defense, banking, healthcare, and critical infrastructure.",
+      "Start an air-gapped AI deployment or security consultation with Origin AI. Frontier models fine-tuned on your infrastructure with zero cloud exposure.",
     url: "https://www.originai.in/contact",
   },
   twitter: {
-    title: "Request a Demo - Origin AI | Air-Gapped AI Deployment",
+    title: "Contact Origin AI - AI for the Air-Gapped Economy",
     description:
-      "See how Origin AI deploys frontier AI on-premise inside air-gapped environments. No data leaves the room.",
+      "Deploy frontier AI behind your walls with Origin AI. Air-gapped, fine-tuned, and enterprise-secured.",
   },
   alternates: {
     canonical: "https://www.originai.in/contact",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
 };
 
 const breadcrumbJsonLd = makeBreadcrumbJsonLd([
-  { name: "Request a Demo", path: "/contact" },
+  { name: "Contact", path: "/contact" },
 ]);
 
 export default function ContactLayout({
