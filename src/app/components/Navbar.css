@@ -1,0 +1,299 @@
+/* ── Morphing Dropdown Engine (adapted for Origin AI's Navbar) ──────── */
+
+.nav-dd-scope {
+  --nav-panel: rgba(14, 19, 23, 0.84);
+  --nav-line: rgba(255, 255, 255, 0.08);
+  --nav-hover: rgba(255, 255, 255, 0.065);
+  --nav-muted: rgba(255, 255, 255, 0.6);
+  --nav-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --nav-morph: 0.5s;
+}
+
+/* Rotating trigger chevron */
+.nav-chevron {
+  transition: transform 0.35s var(--nav-ease);
+}
+
+button[aria-expanded="true"] .nav-chevron {
+  transform: rotate(180deg);
+}
+
+/* Shared morphing dropdown container */
+.nav-dd {
+  --x: 0px;
+  --w: 400px;
+  --h: 300px;
+  --s: 0.97;
+  position: absolute;
+  top: calc(100% + 10px);
+  left: 0;
+  width: var(--w);
+  height: var(--h);
+  transform: translateX(var(--x)) scale(var(--s));
+  transform-origin: 50% 0;
+  opacity: 0;
+  pointer-events: none;
+  border-radius: 16px;
+  background: var(--nav-panel);
+  border: 1px solid var(--nav-line);
+  box-shadow:
+    0 30px 70px -25px rgba(0, 0, 0, 0.65),
+    0 2px 10px rgba(0, 0, 0, 0.2);
+  -webkit-backdrop-filter: blur(22px) saturate(140%);
+  backdrop-filter: blur(22px) saturate(140%);
+  overflow: hidden;
+  transition:
+    transform var(--nav-morph) var(--nav-ease),
+    width var(--nav-morph) var(--nav-ease),
+    height var(--nav-morph) var(--nav-ease),
+    opacity 0.3s ease;
+}
+
+.nav-dd.open {
+  --s: 1;
+  opacity: 1;
+  pointer-events: auto;
+}
+
+/* First open: appear in place without animating x/width/height */
+.nav-dd.instant {
+  transition:
+    opacity 0.3s ease,
+    transform var(--nav-morph) var(--nav-ease);
+}
+
+.nav-dd.instant.snap {
+  transition: none;
+}
+
+/* Content panels inside the shared container */
+.nav-dd-panel {
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 0;
+  visibility: hidden;
+  filter: blur(8px);
+  transform: translateX(0);
+  transition:
+    opacity 0.26s ease,
+    transform var(--nav-morph) var(--nav-ease),
+    filter 0.4s ease,
+    visibility 0s linear var(--nav-morph);
+}
+
+.nav-dd-panel[data-state="exit-left"] {
+  transform: translateX(-56px);
+}
+
+.nav-dd-panel[data-state="exit-right"] {
+  transform: translateX(56px);
+}
+
+.nav-dd-panel[data-state="active"] {
+  opacity: 1;
+  visibility: visible;
+  filter: blur(0);
+  transform: translateX(0);
+  transition:
+    opacity 0.36s ease 0.06s,
+    transform var(--nav-morph) var(--nav-ease),
+    filter 0.45s ease 0.04s,
+    visibility 0s;
+}
+
+.nav-dd-panel.snap {
+  transition: none !important;
+}
+
+/* ── Panel A: Solutions (2 portrait photo cards) ─────────────────────── */
+
+.nav-panel-solutions {
+  width: 446px;
+  height: 308px;
+  padding: 7px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 7px;
+}
+
+.nav-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 14px;
+  isolation: isolate;
+  color: #fff;
+  text-decoration: none;
+}
+
+.nav-card img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -2;
+  transition:
+    transform 0.9s var(--nav-ease),
+    filter 0.5s ease;
+}
+
+.nav-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(
+    to top,
+    rgba(8, 11, 13, 0.9) 0%,
+    rgba(8, 11, 13, 0.4) 40%,
+    rgba(8, 11, 13, 0.05) 65%
+  );
+}
+
+.nav-card:hover img,
+.nav-card:focus-visible img {
+  transform: scale(1.05);
+  filter: brightness(1.08);
+}
+
+.nav-card:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: -2px;
+}
+
+.nav-card strong {
+  font-size: 15.5px;
+  font-weight: 500;
+  margin-bottom: 5px;
+  line-height: 1.25;
+}
+
+.nav-card span {
+  font-size: 13px;
+  line-height: 1.42;
+  color: var(--nav-muted);
+}
+
+/* ── Panel B: Industries (4 rows + crossfading right preview) ────────── */
+
+.nav-panel-industries {
+  width: 664px;
+  height: 358px;
+  display: grid;
+  grid-template-columns: 236px 1fr;
+}
+
+.nav-d-list {
+  display: flex;
+  flex-direction: column;
+  padding: 8px;
+  gap: 2px;
+}
+
+.nav-d-item {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 0 12px;
+  border-radius: 10px;
+  color: #fff;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+}
+
+.nav-d-item.is-active,
+.nav-d-item:hover,
+.nav-d-item:focus-visible {
+  background: var(--nav-hover);
+}
+
+.nav-d-item:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: -2px;
+}
+
+.nav-d-item strong {
+  font-size: 15px;
+  font-weight: 500;
+  margin-bottom: 4px;
+  line-height: 1.25;
+}
+
+.nav-d-item span {
+  font-size: 13px;
+  line-height: 1.42;
+  color: var(--nav-muted);
+}
+
+.nav-d-media {
+  position: relative;
+  overflow: hidden;
+  border-radius: 0 15px 15px 0;
+}
+
+.nav-d-media::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 70px;
+  z-index: 2;
+  pointer-events: none;
+  background: linear-gradient(
+    to right,
+    rgba(14, 19, 23, 0.55),
+    rgba(14, 19, 23, 0)
+  );
+}
+
+.nav-d-media img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transform: scale(1.06);
+  filter: blur(10px);
+  transition:
+    opacity 0.6s ease,
+    transform 0.9s var(--nav-ease),
+    filter 0.6s ease;
+}
+
+.nav-d-media img.is-active {
+  opacity: 1;
+  transform: scale(1);
+  filter: blur(0);
+  z-index: 1;
+}
+
+/* ── Reduced Motion ──────────────────────────────────────────────────── */
+
+@media (prefers-reduced-motion: reduce) {
+  .nav-dd-scope {
+    --nav-morph: 0.01s;
+  }
+
+  .nav-chevron,
+  .nav-dd,
+  .nav-dd-panel,
+  .nav-card img,
+  .nav-d-item,
+  .nav-d-media img {
+    transition-duration: 0.01s !important;
+    transition-delay: 0s !important;
+  }
+
+  .nav-dd-panel,
+  .nav-d-media img {
+    filter: none !important;
+  }
+}
